@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2027 未來科技論壇</title>
+    <!-- 引入 Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+      html { scroll-behavior: smooth; }
+      .hero-section {
+        background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #3b0764 100%);
+        color: white;
+        min-height: 90vh;
+        display: flex;
+        align-items: center;
+      }
+      .speaker-img {
+        width: 120px;
+        height: 120px;
+        object-fit: cover;
+        border-radius: 50%;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. 標題及導覽列 -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">2027 未來科技論壇</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#agenda">議程 Agenda</a></li>
+            <li class="nav-item"><a class="nav-link" href="#speakers">講者 Speakers</a></li>
+            <li class="nav-item"><a class="nav-link" href="#info">活動資訊</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">聯絡我們</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- 2. 開頭區 (滿版主視覺) -->
+    <header class="hero-section text-center">
+      <div class="container">
+        <span class="badge bg-info text-dark mb-3 px-3 py-2 fs-6">2027 年 1 月 15 日 • 台北國際會議中心</span>
+        <h1 class="display-3 fw-bold mb-4">探索 AI 與次世代科技的無限可能</h1>
+        <p class="lead mb-5 text-light opacity-75">匯聚全球頂尖技術領袖、研究員與創業者，共同定義未來十年的科技藍圖。</p>
+        <a href="#contact" class="btn btn-primary btn-lg px-5 py-3 rounded-pill fw-bold shadow">立即報名參加</a>
+      </div>
+    </header>
+
+    <!-- 3. Agenda 議程區 -->
+    <section id="agenda" class="py-5 bg-light">
+      <div class="container py-4">
+        <h2 class="text-center fw-bold mb-5">論壇議程 Agenda</h2>
+        <div class="table-responsive shadow-sm rounded">
+          <table class="table table-hover table-bordered bg-white mb-0 align-middle">
+            <thead class="table-dark">
+              <tr>
+                <th style="width: 20%;">時間</th>
+                <th style="width: 45%;">主題</th>
+                <th style="width: 35%;">主講人</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="fw-bold">09:00 - 09:30</td>
+                <td>報到與交流</td>
+                <td>大會工作人員</td>
+              </tr>
+              <tr>
+                <td class="fw-bold">09:30 - 10:30</td>
+                <td>開幕主題演講：生成式 AI 的下一個十年</td>
+                <td>陳大明（未來科技研究院 院長）</td>
+              </tr>
+              <tr>
+                <td class="fw-bold">10:45 - 12:00</td>
+                <td>量子運算與資訊安全的新挑戰</td>
+                <td>林小美（全球量子實驗室 技術長）</td>
+              </tr>
+              <tr class="table-secondary">
+                <td class="fw-bold">12:00 - 13:30</td>
+                <td colspan="2">午餐交流與新創攤位展示</td>
+              </tr>
+              <tr>
+                <td class="fw-bold">13:30 - 15:00</td>
+                <td>綠色能源與永續資料中心架構</td>
+                <td>張志豪（綠能雲端科技 執行長）</td>
+              </tr>
+              <tr>
+                <td class="fw-bold">15:15 - 16:30</td>
+                <td>高峰對談：人機協作時代的職場轉型</td>
+                <td>全體與談貴賓</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Speakers 講者區 -->
+    <section id="speakers" class="py-5">
+      <div class="container py-4">
+        <h2 class="text-center fw-bold mb-5">重量級講者 Speakers</h2>
+        <div class="row g-4 text-center">
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-4">
+              <img src="https://placehold.co/200x200/1e3a8a/ffffff?text=陳大明" class="speaker-img mx-auto mb-3" alt="陳大明">
+              <h4 class="fw-bold">陳大明</h4>
+              <p class="text-primary mb-2">未來科技研究院 院長</p>
+              <p class="text-muted small">專注於大型語言模型與自主代理系統研究，發表超過百篇國際期刊論文。</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-4">
+              <img src="https://placehold.co/200x200/3b0764/ffffff?text=林小美" class="speaker-img mx-auto mb-3" alt="林小美">
+              <h4 class="fw-bold">林小美</h4>
+              <p class="text-primary mb-2">全球量子實驗室 技術長</p>
+              <p class="text-muted small">帶領團隊突破量子糾錯技術，推動後量子密碼學在金融領域的實際應用。</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-4">
+              <img src="https://placehold.co/200x200/0f172a/ffffff?text=張志豪" class="speaker-img mx-auto mb-3" alt="張志豪">
+              <h4 class="fw-bold">張志豪</h4>
+              <p class="text-primary mb-2">綠能雲端科技 執行長</p>
+              <p class="text-muted small">致力於打造零碳排超大型資料中心，協助企業達成 ESG 永續發展目標。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 活動資訊區 -->
+    <section id="info" class="py-5 bg-light">
+      <div class="container py-4">
+        <h2 class="text-center fw-bold mb-5">活動資訊</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-4">
+              <h5 class="fw-bold mb-3">地理位置</h5>
+              <p class="mb-1"><strong>台北國際會議中心 (TICC)</strong></p>
+              <p class="text-muted small mb-0">台北市信義區信義路五段 1 號 3 樓大會堂</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-4">
+              <h5 class="fw-bold mb-3">交通方式</h5>
+              <ul class="text-muted small ps-3 mb-0">
+                <li><strong>捷運：</strong>淡水信義線「台北101/世貿站」1 號出口步行 2 分鐘。</li>
+                <li><strong>公車：</strong>可搭乘至「世貿中心站」下車。</li>
+                <li><strong>停車：</strong>會場附設地下收費停車場。</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-4">
+              <h5 class="fw-bold mb-3">住宿優惠</h5>
+              <p class="text-muted small mb-0">憑論壇報名確認信，入住合作飯店（信義區星級飯店）可享大會專屬 <strong>85 折優惠</strong>，並含翌日雙人早餐。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact 聯絡表單 -->
+    <section id="contact" class="py-5">
+      <div class="container py-4" style="max-width: 680px;">
+        <h2 class="text-center fw-bold mb-4">聯絡我們 / 立即報名</h2>
+        <form class="card border-0 shadow p-4">
+          <div class="mb-3">
+            <label for="name" class="form-label fw-bold">姓名</label>
+            <input type="text" class="form-control" id="name" placeholder="請輸入您的姓名" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label fw-bold">電子郵件 Email</label>
+            <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label fw-bold">留言內容</label>
+            <textarea class="form-control" id="message" rows="4" placeholder="請輸入您的問題或報名備註..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-100 py-2 fw-bold">送出表單</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 7. 頁尾設計 -->
+    <footer class="bg-dark text-white text-center py-4">
+      <div class="container">
+        <p class="mb-1 fw-bold">2027 未來科技論壇</p>
+        <p class="small text-secondary mb-0">&copy; 2027 Future Tech Forum. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- 引入 Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
